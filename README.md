@@ -9,6 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/icyreimu/flipnizzy/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/icyreimu/flipnizzy?label=download"></a>
+  <a href="https://github.com/icyreimu/flipnizzy/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/icyreimu/flipnizzy/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/icyreimu/flipnizzy"></a>
+</p>
+
+<p align="center">
   <img src="docs/img/desktop.png" height="420" alt="Flipnizzy on Windows: a three-game Switch bundle priced, Good flip">
   &nbsp;
   <img src="docs/img/android.png" height="420" alt="Flipnizzy on Android: a bundle photographed with the camera and priced">
@@ -19,7 +25,7 @@
 
 ## Download
 
-**[Download the latest release](https://github.com/icyreimu/flipnizzy/releases/latest)**, then pick the file for your platform:
+Grab both from **[Releases](https://github.com/icyreimu/flipnizzy/releases/latest)**:
 
 | | File | |
 |---|---|---|
