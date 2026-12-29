@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/icon-v1.png" width="108" alt="Flipnizzy" align="middle">
+  <img src="docs/images/icon-v1.png" width="92" alt="Flipnizzy" align="middle">
   &nbsp;&nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/wordmark-dark-v1.png">
@@ -12,9 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/icyreimu/flipnizzy/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/icyreimu/flipnizzy?label=download"></a>
-  <a href="https://github.com/icyreimu/flipnizzy/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/icyreimu/flipnizzy/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/icyreimu/flipnizzy"></a>
+  <a href="https://github.com/icyreimu/flipnizzy/releases/latest"><b>Download the latest release</b></a>
 </p>
 
 <p align="center">
