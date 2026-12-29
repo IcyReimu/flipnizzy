@@ -1,16 +1,24 @@
 <p align="center">
-  <img src="assets/brand/icon.png" width="120" alt="Flipnizzy">
+  <img src="assets/brand/icon.png" width="96" alt="Flipnizzy">
+</p>
+
+<h1 align="center">Flipnizzy</h1>
+
+<p align="center">
+  Snipe game bundles fast. Point your phone at a pile of games, or screenshot a Vinted, eBay or Facebook listing, and Flipnizzy uses Gemini to spot every game, then pulls recent <b>eBay UK sold prices</b> and live <b>CeX cash/voucher prices</b> side by side.
 </p>
 
 <p align="center">
-  Snipe game bundles fast: point your phone at a pile of games, or screenshot a listing, and Flipnizzy prices every game against recent <b>eBay UK sold prices</b> and live <b>CeX prices</b>.
+  <a href="https://github.com/icyreimu/flipnizzy/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/icyreimu/flipnizzy?label=download"></a>
+  <a href="https://github.com/icyreimu/flipnizzy/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/icyreimu/flipnizzy/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/icyreimu/flipnizzy"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/icyreimu/flipnizzy/releases/latest"><b>Download the latest release</b></a>
+  <img src="docs/img/desktop.png" height="420" alt="Flipnizzy on Windows: a three-game Switch bundle priced, Good flip">
+  &nbsp;
+  <img src="docs/img/android.png" height="420" alt="Flipnizzy on Android: a bundle photographed with the camera and priced">
 </p>
-
-![Flipnizzy on Windows: a three-game Switch bundle priced, Good flip](docs/img/desktop.png)
 
 > [!NOTE]
 > **Flipnizzy is still a work in progress, and it's vibecoded: built almost entirely with AI.** Expect the odd bug, especially when eBay, CeX or Vinted change their sites. If something breaks, shows a wrong price or picks the wrong game, please report it: use **Report a problem** in the app (it fills in the details for you) or [open an issue](https://github.com/icyreimu/flipnizzy/issues/new/choose). Ideas are welcome too.
@@ -27,8 +35,6 @@ Grab both from **[Releases](https://github.com/icyreimu/flipnizzy/releases/lates
 > Windows may say "Windows protected your PC" because the app isn't code-signed. Click **More info → Run anyway**. Android will ask you to allow installing apps from your browser or file manager the first time.
 
 ## What it does
-
-![Flipnizzy on Android: a bundle photographed with the camera and priced](docs/img/android.png)
 
 - **Android: the camera comes first.** Open the app, point it at the games or at a listing on another screen, tap the shutter. You can also share a screenshot to Flipnizzy or pick one from the gallery.
 - **Windows: auto-scans any screenshot you copy** (Win+Shift+S), or paste/drop an image. Global hotkeys and a tray icon keep it out of the way.
