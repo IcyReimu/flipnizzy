@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark-v3.png">
-    <img src="docs/images/logo-light-v3.png" alt="Flipnizzy" width="400">
+    <img src="docs/images/logo-light-v3.png" alt="Flipnizzy" width="360">
   </picture>
 </p>
 
