@@ -2,16 +2,12 @@
   <img src="assets/brand/icon.png" width="96" alt="Flipnizzy">
 </p>
 
-<h1 align="center">Flipnizzy</h1>
-
 <p align="center">
   Snipe game bundles fast. Point your phone at a pile of games, or screenshot a Vinted, eBay or Facebook listing, and Flipnizzy uses Gemini to spot every game, then pulls recent <b>eBay UK sold prices</b> and live <b>CeX cash/voucher prices</b> side by side.
 </p>
 
 <p align="center">
-  <a href="https://github.com/icyreimu/flipnizzy/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/icyreimu/flipnizzy?label=download"></a>
-  <a href="https://github.com/icyreimu/flipnizzy/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/icyreimu/flipnizzy/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/icyreimu/flipnizzy"></a>
+  <a href="https://github.com/icyreimu/flipnizzy/releases/latest"><b>Download the latest release</b></a>
 </p>
 
 <p align="center">
@@ -25,7 +21,7 @@
 
 ## Download
 
-Grab both from **[Releases](https://github.com/icyreimu/flipnizzy/releases/latest)**:
+**[Download the latest release](https://github.com/icyreimu/flipnizzy/releases/latest)**, then pick the file for your platform:
 
 | | File | |
 |---|---|---|
