@@ -21,12 +21,9 @@
   <img src="docs/img/android.png" height="420" alt="Flipnizzy on Android: a bundle photographed with the camera and priced">
 </p>
 
-> [!NOTE]
-> **Flipnizzy is still a work in progress, and it's vibecoded: built almost entirely with AI.** Expect the odd bug, especially when eBay, CeX or Vinted change their sites. If something breaks, shows a wrong price or picks the wrong game, please report it: use **Report a problem** in the app (it fills in the details for you) or [open an issue](https://github.com/icyreimu/flipnizzy/issues/new/choose). Ideas are welcome too.
-
 ## Download
 
-Grab both from **[Releases](https://github.com/icyreimu/flipnizzy/releases/latest)**:
+**[Download for Windows](https://github.com/icyreimu/flipnizzy/releases/latest)** or **[Download for Android](https://github.com/icyreimu/flipnizzy/releases/latest)**:
 
 | | File | |
 |---|---|---|
@@ -45,19 +42,13 @@ Grab both from **[Releases](https://github.com/icyreimu/flipnizzy/releases/lates
 - Skips eBay "choose your game" listings, job lots and empty cases that would skew sold prices.
 - Reads the listing price and tells you if it's a **Good flip**, **Thin margin** or **Pass**, plus the **max offer** for your target profit.
 - Sort by value, retry failed lookups, scan history, CSV export, copy or share a summary, dark and light themes.
-- Both apps update themselves from this repo's releases, and both are always on the same version.
+- Both apps update themselves from this repo's releases and stay on the same version.
 
 ## First-time setup
 
 1. Get a free Gemini API key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey) and paste it into Settings → AI.
 2. Sign in to eBay once (Settings → Lookups → **Sign in to eBay**). eBay only shows sold prices to signed-in visitors. Tick **Stay signed in**.
 3. If a site asks "are you human?", Flipnizzy shows a **Solve** button on that game. Do the check, then press Retry.
-
-Windows uses the Edge WebView2 engine that comes with Windows 10 and 11, so there's nothing else to install.
-
-### Coming from 2.x (the Electron version)?
-
-2.x can't update to 3.0 by itself, so download the 3.0 installer once and uninstall the old Flipnizzy. Your settings and scan history are copied over the first time 3.0 starts. Your Gemini key and eBay sign-in aren't, so you'll enter those again. From then on, updates are automatic.
 
 ## How it's built
 
@@ -84,7 +75,11 @@ Both apps open CeX, eBay and Vinted in hidden browser windows and read them with
 
 Debug Android builds install as a separate app ("Flipnizzy" with the package `com.icyreimu.flipnizzy.dev`), so they never clash with the release version.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how the pieces fit, and [docs/releasing.md](docs/releasing.md) for publishing a new version.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/releasing.md](docs/releasing.md).
+
+## Reporting a problem
+
+If a price is wrong or a game is misidentified, use **Report a problem** in the app, which fills in the details for you, or [open an issue](https://github.com/icyreimu/flipnizzy/issues/new/choose).
 
 ## Licence
 
