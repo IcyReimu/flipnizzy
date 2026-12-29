@@ -2,6 +2,8 @@
   <img src="assets/brand/icon.png" width="96" alt="Flipnizzy">
 </p>
 
+<h1 align="center">Flipnizzy</h1>
+
 <p align="center">
   Snipe game bundles fast. Point your phone at a pile of games, or screenshot a Vinted, eBay or Facebook listing, and Flipnizzy uses Gemini to spot every game, then pulls recent <b>eBay UK sold prices</b> and live <b>CeX cash/voucher prices</b> side by side.
 </p>
