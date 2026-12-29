@@ -1,7 +1,9 @@
 <p align="center">
+  <img src="docs/images/icon-v1.png" width="360" alt="Flipnizzy" align="middle">
+  &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark-v3.png">
-    <img src="docs/images/logo-light-v3.png" alt="Flipnizzy" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/wordmark-dark-v1.png">
+    <img src="docs/images/wordmark-light-v1.png" width="300" alt="Flipnizzy" align="middle">
   </picture>
 </p>
 
